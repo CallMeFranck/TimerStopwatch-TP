@@ -51,7 +51,7 @@
         <dependency>
             <groupId>io.cucumber</groupId>
             <artifactId>cucumber-java</artifactId>
-            <version>6.10.4</version> <!-- Utilise la version appropriée de Cucumber -->
+            <version>7.34.2</version> <!-- Utilise la version appropriée de Cucumber -->
             <scope>test</scope>
         </dependency>
         <dependency>
